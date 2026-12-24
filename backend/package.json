@@ -15,16 +15,16 @@
         "migrate:create": "node-pg-migrate create"
     },
     "dependencies": {
-        "@hono/node-server": "2.1.5",
-        "hono": "4.13.14",
-        "node-pg-migrate": "9.0.0",
+        "@hono/node-server": "2.2.0",
+        "hono": "4.13.28",
+        "node-pg-migrate": "9.0.1",
         "pg": "8.23.1"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.6.4",
-        "@types/node": "26.6.6",
+        "@biomejs/biome": "2.6.12",
+        "@types/node": "26.6.12",
         "@types/pg": "8.23.1",
-        "tsx": "4.23.15",
-        "typescript": "7.0.2"
+        "tsx": "4.23.16",
+        "typescript": "7.1.2"
     }
 }
